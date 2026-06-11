@@ -1,0 +1,194 @@
+Total pages: 25
+=== PAGE 1 ===
+Modelos, Métodos e T écnicas da Engenharia de Software aplicados em um 
+cenário real. 
+Projeto Integrador A3 
+Da ideia à proposta de solução de software 
+T ecnologia da Informação • 2026. 1  Engenharia de Software 
+=== PAGE 2 ===
+Aplicação Prática 
+A A3 é o momento em que vocês vão aplicar os conceitos 
+estudados para propor uma solução organizada, viável e bem 
+justificada. 
+Não é necessário programar! 
+O foco é a documentação técnica, o planejamento e a modelagem 
+da solução. Atividade em grupo 2 a 3 pessoas). 
+Vale como avaliação final do semestre. 
+Integra todos os temas da disciplina. 
+Exige relatório e apresentação oral. 
+O que é a Atividade A3? #02 
+=== PAGE 3 ===
+Queremos avaliar sua capacidade de pensar como um Engenheiro de Software .
+Análise 
+Capacidade de entender um problema e 
+levantar requisitos. 
+Processos 
+Escolha consciente de modelos e métodos de 
+trabalho. 
+Arquitetura 
+Decisões estruturais e prototipação funcional. Objetivo do Projeto Integrador #03 
+=== PAGE 4 ===
+Grupos de 2 a 3 pessoas 
+Equipes pequenas garantem que todos participem ativamente de cada etapa. 
+T odos devem dominar o projeto completo. 
+A apresentação deve ser dividida igualmente. 
+A colaboração é um critério de avaliação. 
+Organização das Equipes #04 
+=== PAGE 5 ===
+"Escolher um problema real  e propor uma 
+solução de software simples  para 
+resolvê-lo. " Onde encontrar problemas? 
+Pense em ineficiências do dia a dia: 
+Dificuldade de agendar horários. 
+Controles feitos em papel ou Excel. 
+Comunicação falha com clientes. 
+Falta de visibilidade de estoque. A Ideia Central do Projeto #05 
+=== PAGE 6 ===
+Vocês podem propor outros temas, desde que sejam simples e viáveis para documentar. 
+Agendamento para Clínicas 
+ Pedidos para 
+Lanchonete 
+Gestão de T arefas 
+Estudantis 
+Chamados de Suporte 
+T écnico Sugestões de Temas #06 
+=== PAGE 7 ===
+Fase de Planejamento Artefato Técnico 
+Definição do Problema e Solução T exto descritivo 
+Engenharia de Requisitos Lista de RF e RNF 
+Processo e Agilidade Modelo de Processo + Backlog 
+Design e Interface Protótipo Visual 
+Estrutura T écnica Diagrama de Arquitetura Componentes Obrigatórios #07 
+=== PAGE 8 ===
+Escolha com Precisão 
+Um problema bem definido é meio caminho andado. Evite 
+temas genéricos como "gestão de empresas" . Perguntas para o grupo: 
+Exemplo:  "Uma barbearia controla agendamentos pelo WhatsApp 
+e acaba marcando horários repetidos. " Quem tem esse problema? 
+Como é resolvido hoje? 
+O que o software vai melhorar? 
+Etapa 1: O Problema Real #08 
+=== PAGE 9 ===
+O que o sistema faz e para quem ele serve? 
+Público: 
+ Clientes e Dono da Barbearia. 
+Diferencial: 
+ Agenda online 24h sem conflitos. 
+Resultado: 
+ Fim das faltas e horários duplicados. Etapa 2: Proposta da Solução #09 
+=== PAGE 10 ===
+Funcionais (RF) 
+Pelo menos 5 itens. Não Funcionais (RNF) 
+Pelo menos 3 itens. 
+Cadastro de clientes. 
+Agendamento de horários. 
+Confirmação por e-mail. Resposta em até 3 segundos. 
+Interface responsiva (mobile). 
+Proteção de dados LGPD. 
+Etapa 3: Requisitos do Sistema #10 
+=== PAGE 11 ===
+Como o software será construído? Escolha e justifique :
+Exemplo:  "Escolhemos prototipação porque o cliente ainda não sabe exatamente como deseja a tela. " Cascata 
+Para requisitos muito rígidos e conhecidos. Prototipação 
+Quando o visual e a validação são prioridades. Incremental 
+Para entregar partes funcionais rapidamente. Etapa 4: Modelo de Processo #11 
+=== PAGE 12 ===
+Product Backlog 
+Lista de 6 a 8 tarefas priorizadas. Simulação de Sprint 
+Escolham 3 ou 4 itens do topo para a "Sprint 01" . 
+Isso demonstra que vocês sabem priorizar o valor de negócio. Visualizar horários livres. 
+Agendar atendimento. 
+Cancelar agendamento. 
+Etapa 5: Agilidade e Backlog #12 
+=== PAGE 13 ===
+Visualização da Ideia 
+Não precisa ser funcional, mas precisa ser claro . Mostre o 
+fluxo principal. 
+Ferramentas sugeridas: T elas obrigatórias: 
+T ela Inicial Login/Home). 
+T ela de Funcionalidade Principal. 
+T ela de Resultado/Sucesso. 
+Etapa 6: Protótipo da Solução #13 
+=== PAGE 14 ===
+Usuário → Web App → API → Banco Estrutura do Sistema 
+Como as partes se conectam? Defina o estilo: 
+Monolítica:  T udo em um só lugar. 
+Em Camadas:  Divisão de responsabilidades. 
+Etapa 7: Visão Arquitetural #14 
+=== PAGE 15 ===
+Justifique pelo menos uma  decisão técnica baseada em padrões. 
+MVC
+ Separação entre dados e interface. Singleton 
+ Conexão única com o banco. Validação 
+ Tratamento de dados na entrada. Etapa 8: Padrões e Práticas #15 
+=== PAGE 16 ===
+Ciclo de Sustentação 
+Como o projeto sobrevive após o lançamento? Pense em: 
+"Usaremos GitHub para versionar e teremos um ambiente de teste 
+antes de publicar a versão final para o cliente. " Versionamento GitHub. 
+Plano de T estes simples. 
+Como reportar erros. 
+Etapa 9: Entrega e Evolução #16 
+=== PAGE 17 ===
+•4. Gestão e Design 
+Estrutura Sugerida (5 a 8 páginas) 
+1. Identificação 
+O Relatório do Projeto #17 
+=== PAGE 18 ===
+5 a 8 Minutos 
+Seja objetivo! O tempo é curto para vender sua ideia técnica. O que mostrar: 
+O "Porquê" do sistema. 
+O protótipo em ação. 
+As principais decisões técnicas. 
+Conclusão do grupo. 
+A Apresentação Final #18 
+=== PAGE 19 ===
+O protótipo deve ser entregue em formato digital acessível. 
+Critério: Clareza da solução > Beleza visual. 
+Link do Figma ou Canva. 
+ PDF com prints das telas. 
+ Slides detalhando o fluxo. Entrega do Protótipo #19 
+=== PAGE 20 ===
+Item Avaliado Pontuação 
+Clareza do Problema e Solução 2,0
+Qualidade dos Requisitos RF/RNF 2,0
+Processo, Backlog e Arquitetura 3,0
+Protótipo Visual 1,5
+Apresentação e Participação 1,5Critérios de Avaliação #20 
+=== PAGE 21 ===
+Problema:  Barber perde horários no WhatsApp. 
+Solução:  App de agendamento online. 
+RF  Cadastrar, Consultar, Agendar. Arquitetura:  App Web em camadas. 
+Processo:  Prototipação + Scrum. 
+Prática:  Validação de dados na entrada. Mini Exemplo: Agenda Fácil #21 
+=== PAGE 22 ===
+Problema está claro? 
+Há pelo menos 5 RF? 
+Há pelo menos 3 RNF? 
+Processo foi justificado? Backlog está priorizado? 
+Protótipo tem 3 telas? 
+Arquitetura foi desenhada? 
+T odos sabem explicar? 
+Checklist Pré-Entrega #22 
+=== PAGE 23 ===
+Complexidade 
+T entar criar um "Novo Facebook" . Foque em UM 
+problema pequeno. Confusão 
+Confundir Requisito Funcional (ação) com Não 
+Funcional (qualidade). Isolamento 
+Deixar apenas uma pessoa fazer tudo ou apenas 
+uma apresentar. O que NÃO fazer no projeto #23 
+=== PAGE 24 ===
+Semana 1 
+Grupos e Problema. 
+Semana 2 
+Requisitos e Processo. 
+Semana 3 
+Protótipo e Arquitetura. 
+Semana 4 
+Apresentação Final. Roteiro de Trabalho #24 
+=== PAGE 25 ===
+"Se vocês fossem apresentar essa solução para um 
+cliente real, o que precisaria estar claro para ele conﬁar 
+no seu trabalho?" Reﬂexão Final 
+Mãos à obra e bom projeto! 
